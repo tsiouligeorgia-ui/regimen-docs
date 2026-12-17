@@ -265,7 +265,7 @@ P["faq"] = ("Frequently asked questions", "".join(
 
 P["support"] = ("Support", """
 <h2>Contact</h2>
-<p>The support contact form will be linked here once published.</p>
+<p><a href="https://form.jotform.com/263504167669365">Open the support form</a>. Include your store address, what you expected, and what happened.</p>
 <h2>What to include</h2>
 <ul>
 <li>Your store address (the <code>.myshopify.com</code> one is fine).</li>
