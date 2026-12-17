@@ -1,0 +1,30 @@
+:root{--paper:#EDEBE6;--ink:#2F3325;--muted:#57594C;--line:#CFCCC2;--olive:#4E5742;--band:#E2DFD7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 1.0625rem/1.65 "Noto Sans",system-ui,sans-serif}
+a{color:var(--olive);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:8px 12px}
+.skip:focus{left:8px;top:8px;z-index:10}
+.wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:64px;max-width:1120px;margin:0 auto;padding:40px 24px 96px}
+header.site{grid-column:1/-1;display:flex;align-items:baseline;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+header.site strong{font:200 2rem/1 "Noto Serif",Georgia,serif}
+header.site span{color:var(--muted)}
+nav ul{list-style:none;margin:0;padding:0;position:sticky;top:24px}
+nav a{display:block;padding:10px 0;text-decoration:none;color:var(--ink);min-height:44px}
+nav a[aria-current=page]{border-bottom:1px solid var(--ink);font-weight:500}
+main{min-width:0;max-width:720px}
+h1{font:200 clamp(2.5rem,6vw,3.75rem)/1.05 "Noto Serif",Georgia,serif;margin:0 0 24px}
+h2{font:300 1.75rem/1.2 "Noto Serif",Georgia,serif;margin:56px 0 12px}
+h3{font-weight:500;font-size:1.0625rem;margin:32px 0 6px}
+p,ul,ol{margin:0 0 16px}
+li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:.9375rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:500}
+code{background:var(--band);padding:1px 6px;border-radius:2px;font-size:.9em}
+.note{background:var(--band);border-radius:8px;padding:16px 20px;margin:24px 0}
+.note p:last-child{margin:0}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;padding:12px 0;font-weight:400;min-height:44px}
+footer.site{grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:.9375rem}
+@media (max-width:800px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px}nav ul{position:static;display:flex;flex-wrap:wrap;gap:0 20px}}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Shelf · Shelf theme documentation</title>
+<meta name="description" content="Documentation for Shelf, a Shopify theme for skincare and beauty shops.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<header class="site"><strong>Shelf</strong><span>Theme documentation</span></header>
+<nav aria-label="Documentation"><ul><li><a href="index.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="theme-settings.html">Theme settings</a></li><li><a href="sections.html">Sections and blocks</a></li><li><a href="the-shelf.html" aria-current="page">The Shelf</a></li><li><a href="store-features.html">Store features</a></li><li><a href="faq.html">FAQ</a></li><li><a href="support.html">Support</a></li></ul></nav>
+<main id="content">
+<h1>The Shelf</h1>
+
+<p>The Shelf lets shoppers build a routine. Each step of the routine has a few products. The shopper picks one product and a size for each step, the choices stand on a shelf, and one button adds everything to the bag.</p>
+<h2>Set it up</h2>
+<ol>
+<li>In Shopify admin, go to <strong>Online Store &rarr; Pages</strong> and create a page called Routine. Set its template to <strong>page.routine</strong>.</li>
+<li>Open that page in the theme editor. Select the <strong>Routine builder</strong> section.</li>
+<li>Add a <strong>Routine</strong> block for each routine, for example Morning and Evening. With only one routine, the tabs are hidden.</li>
+<li>Inside each routine, add a <strong>Step</strong> block for each step, for example Cleanse, Treat, Seal.</li>
+<li>For each step, choose the <strong>collection</strong> its products come from, and how many to show (up to three). Mark a step <strong>Optional</strong> if shoppers may skip it.</li>
+<li>Add the page to your menu.</li>
+</ol>
+<p>You can also place the Routine builder section on any other page. The <strong>Routine steps</strong> section is a simple, non-interactive list of steps you can use on the home page.</p>
+<h2>Section settings</h2>
+<ul>
+<li>Heading and intro text, and the heading level.</li>
+<li>Colour schemes for the page and for the shelf.</li>
+<li>Show or hide the shelf.</li>
+<li>Let shoppers copy a link to their routine. The link remembers their choices, so they can share it.</li>
+</ul>
+<h2>Product images for the shelf</h2>
+<p>The shelf looks best when each product has a transparent cut-out image. Without one, Shelf shows the product's normal photo on a card.</p>
+<p>Add two optional product metafields in <strong>Settings &rarr; Custom data &rarr; Products</strong>:</p>
+<table>
+<tr><th>Name</th><th>Namespace and key</th><th>Type</th><th>What to put in</th></tr>
+<tr><td>Shelf image</td><td><code>custom.shelf_image</code></td><td>File</td><td>A transparent PNG of the product on its own.</td></tr>
+<tr><td>Shelf height</td><td><code>custom.shelf_height</code></td><td>Integer</td><td>The real product height in millimetres. It lets a smaller size look smaller on the shelf.</td></tr>
+</table>
+<p>Then fill them in on each product page in Shopify admin, under Metafields.</p>
+<h2>How shoppers use it</h2>
+<ul>
+<li>Choosing a product in a step replaces the previous one. Remove empties the step.</li>
+<li>Under the shelf they see each step's price, the total and the free shipping bar.</li>
+<li>One button adds all chosen products to the bag and opens the cart drawer.</li>
+<li>It works with the keyboard, and the total and shipping message are announced to screen readers.</li>
+<li>If a size is sold out, shoppers can't pick it. If something goes wrong adding to the bag, a message explains.</li>
+</ul>
+
+</main>
+<footer class="site">Shelf 1.0.0. Need help? See <a href="support.html">Support</a>.</footer>
+</div>
+</body>
+</html>
