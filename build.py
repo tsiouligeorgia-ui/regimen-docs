@@ -56,20 +56,20 @@ def page(slug, title, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} · Shelf theme documentation</title>
-<meta name="description" content="Documentation for Shelf, a Shopify theme for skincare and beauty shops.">
+<title>{html.escape(title)} · Regimen theme documentation</title>
+<meta name="description" content="Documentation for Regimen, a Shopify theme for skincare and beauty shops.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <div class="wrap">
-<header class="site"><strong>Shelf</strong><span>Theme documentation</span></header>
+<header class="site"><strong>Regimen</strong><span>Theme documentation</span></header>
 <nav aria-label="Documentation"><ul>{nav}</ul></nav>
 <main id="content">
 <h1>{html.escape(title)}</h1>
 {body}
 </main>
-<footer class="site">Shelf 1.0.0. Need help? See <a href="support.html">Support</a>.</footer>
+<footer class="site">Regimen 1.0.0. Need help? See <a href="support.html">Support</a>.</footer>
 </div>
 </body>
 </html>
@@ -77,8 +77,8 @@ def page(slug, title, body):
 
 P = {}
 
-P["index"] = ("Shelf theme documentation", """
-<p>Shelf is a Shopify theme for skincare and beauty shops. It is calm and quiet, with large type, plenty of space and soft motion. Its signature feature is <strong>the Shelf</strong>, a routine builder: shoppers pick one product per step of a routine, see the choices line up on a shelf, and add the whole routine to their bag in one tap.</p>
+P["index"] = ("Regimen theme documentation", """
+<p>Regimen is a Shopify theme for skincare and beauty shops. It is calm and quiet, with large type, plenty of space and soft motion. Its signature feature is <strong>the Shelf</strong>, a routine builder: shoppers pick one product per step of a routine, see the choices line up on a shelf, and add the whole routine to their bag in one tap.</p>
 <h2>What you get</h2>
 <ul>
 <li>The Shelf routine builder, which works on its own page or inside any other page.</li>
@@ -96,12 +96,12 @@ P["index"] = ("Shelf theme documentation", """
 <li><a href="store-features.html">Store features</a>: filters, payments, cookies and privacy, pickup and subscriptions.</li>
 <li><a href="faq.html">FAQ</a> and <a href="support.html">Support</a> if something does not look right.</li>
 </ol>
-<div class="note"><p>Shelf works without any third-party app. Everything described here is built into the theme or into Shopify itself.</p></div>
+<div class="note"><p>Regimen works without any third-party app. Everything described here is built into the theme or into Shopify itself.</p></div>
 """)
 
 P["getting-started"] = ("Getting started", """
 <h2>1. Add the theme</h2>
-<p>After you buy Shelf from the Shopify Theme Store, it appears under <strong>Online Store &rarr; Themes</strong> in your Shopify admin. Choose <strong>Customize</strong> to open the theme editor. Your shop does not change until you press <strong>Publish</strong>.</p>
+<p>After you buy Regimen from the Shopify Theme Store, it appears under <strong>Online Store &rarr; Themes</strong> in your Shopify admin. Choose <strong>Customize</strong> to open the theme editor. Your shop does not change until you press <strong>Publish</strong>.</p>
 <h2>2. Add your logo, fonts and colours</h2>
 <p>In the theme editor, open <strong>Theme settings</strong> (the paintbrush icon). See <a href="theme-settings.html">Theme settings</a> for each option.</p>
 <h2>3. Set up your menus</h2>
@@ -115,9 +115,9 @@ P["getting-started"] = ("Getting started", """
 <h2>6. Check payments and checkout</h2>
 <p>Add a product to the bag on your live shop and go all the way to checkout. Shop Pay and other quick-pay buttons only appear when your store has Shopify Payments and Shop Pay turned on. See <a href="store-features.html">Store features</a>.</p>
 <h2>7. Add your policies</h2>
-<p>The terms and privacy pages show the policies you write in <strong>Settings &rarr; Policies</strong>. Shelf provides the layout only. The text is yours.</p>
+<p>The terms and privacy pages show the policies you write in <strong>Settings &rarr; Policies</strong>. Regimen provides the layout only. The text is yours.</p>
 <h2>Languages</h2>
-<p>Shelf is provided in English. To translate it, use Shopify's built-in translation tools under <strong>Settings &rarr; Languages</strong>, or a translation app of your choice.</p>
+<p>Regimen is provided in English. To translate it, use Shopify's built-in translation tools under <strong>Settings &rarr; Languages</strong>, or a translation app of your choice.</p>
 """)
 
 P["theme-settings"] = ("Theme settings", """
@@ -131,7 +131,7 @@ P["theme-settings"] = ("Theme settings", """
 <tr><td>Colours</td><td>The colour schemes. See below.</td></tr>
 </table>
 <h2>Colour schemes</h2>
-<p>A colour scheme is a set of colours: background, text, muted text, lines, button and button text. Shelf comes with six schemes: paper, band, sage, sand, olive and dark. You can edit them or add more.</p>
+<p>A colour scheme is a set of colours: background, text, muted text, lines, button and button text. Regimen comes with six schemes: paper, band, sage, sand, olive and dark. You can edit them or add more.</p>
 <p>Every section has a <strong>Color scheme</strong> setting, so you decide which scheme each part of a page uses.</p>
 <div class="note"><p>Colour contrast matters. Keep text and background colours far enough apart to read comfortably. A text colour that is too close to its background is hard to read for many people.</p></div>
 <h2>Header and footer</h2>
@@ -163,7 +163,7 @@ P["sections"] = ("Sections and blocks", """
 <h3>Choosing which part of an image stays in view</h3>
 <p>The Hero and Image banner sections have two image settings that help your photo look right on every screen:</p>
 <ul>
-<li><strong>Focal point:</strong> click the image in the section settings and set the point that must always stay visible, such as a face. Shelf keeps that point in view when the screen shape changes.</li>
+<li><strong>Focal point:</strong> click the image in the section settings and set the point that must always stay visible, such as a face. Regimen keeps that point in view when the screen shape changes.</li>
 <li><strong>Image on phones:</strong> optional. Choose a different photo for screens narrower than 750px. You can set its own focal point too. If you leave it empty, the main image is used.</li>
 </ul>
 <h3>Darkening a hero image</h3>
@@ -206,7 +206,7 @@ P["the-shelf"] = ("The Shelf", """
 <li>Let shoppers copy a link to their routine. The link remembers their choices, so they can share it.</li>
 </ul>
 <h2>Product images for the shelf</h2>
-<p>The shelf looks best when each product has a transparent cut-out image. Without one, Shelf shows the product's normal photo on a card.</p>
+<p>The shelf looks best when each product has a transparent cut-out image. Without one, the shelf shows the product's normal photo on a card.</p>
 <p>Add two optional product metafields in <strong>Settings &rarr; Custom data &rarr; Products</strong>:</p>
 <table>
 <tr><th>Name</th><th>Namespace and key</th><th>Type</th><th>What to put in</th></tr>
@@ -241,9 +241,9 @@ P["store-features"] = ("Store features", """
 <h2>Subscriptions and selling plans</h2>
 <p>If a product has selling plans, the product page shows <strong>One-time purchase</strong> and each plan with its price. The chosen plan is shown in the cart. Plans are created in Shopify admin by Shopify's subscription features or a subscription app.</p>
 <h2>Unit prices</h2>
-<p>If you give a product a unit price (for example per 100 ml) in the product's price settings, Shelf shows it on product cards, on the product page and in the cart.</p>
+<p>If you give a product a unit price (for example per 100 ml) in the product's price settings, Regimen shows it on product cards, on the product page and in the cart.</p>
 <h2>Cookies and privacy</h2>
-<p>Shelf does not include its own cookie banner. Use Shopify's: in Shopify admin, go to <strong>Settings &rarr; Customer privacy</strong>, turn on the cookie banner and choose the regions where it should appear. The banner only shows to visitors in those regions, and only until they make a choice. Whether you need a banner, and what it must say, depends on where you sell. Check with a legal adviser.</p>
+<p>Regimen does not include its own cookie banner. Use Shopify's: in Shopify admin, go to <strong>Settings &rarr; Customer privacy</strong>, turn on the cookie banner and choose the regions where it should appear. The banner only shows to visitors in those regions, and only until they make a choice. Whether you need a banner, and what it must say, depends on where you sell. Check with a legal adviser.</p>
 <h2>Terms, privacy and withdrawal form</h2>
 <p>Create the pages in <strong>Online Store &rarr; Pages</strong> and use the templates <strong>page.terms</strong> and <strong>page.privacy</strong>. The text comes from your policies in <strong>Settings &rarr; Policies</strong>. The optional Withdrawal form block sends a message to your store email through Shopify's contact form. Shopify does not email the shopper a confirmation, so reply to them yourself if the law where you sell requires it.</p>
 <h2>Custom Liquid and app blocks</h2>
@@ -251,13 +251,13 @@ P["store-features"] = ("Store features", """
 """)
 
 faqs = [
- ("Do I need an app to use Shelf?", "No. Every feature is built into the theme or into Shopify. Filtering uses Shopify's own Search &amp; Discovery app, which is free."),
+ ("Do I need an app to use Regimen?", "No. Every feature is built into the theme or into Shopify. Filtering uses Shopify's own Search &amp; Discovery app, which is free."),
  ("The Shop Pay button does not show on my product page.", "Shopify shows it only when Shopify Payments is active and Shop Pay is turned on in Settings &rarr; Payments, and the store sells in a supported currency and country. Test stores that use only the Bogus Gateway never show it."),
  ("Checkout does nothing when I click it in the theme editor.", "The editor's preview does not let you leave to checkout. Open the preview link instead, or your live shop, and try there."),
  ("Why is the Shelf showing a card instead of a cut-out?", "The product has no Shelf image. Add a transparent PNG in the <code>custom.shelf_image</code> metafield. See <a href=\"the-shelf.html\">The Shelf</a>."),
  ("My filters do not show.", "Set them up in the Search &amp; Discovery app under Filters. Also check that <strong>Show filter panel</strong> is ticked in the section."),
  ("The free shipping bar says one thing, but checkout charges shipping.", "The bar uses the goal number in Theme settings &rarr; Cart. Your real shipping rates live in Settings &rarr; Shipping and delivery. Make the two match."),
- ("I do not see a cookie banner.", "Shelf uses Shopify's own banner. Turn it on in Settings &rarr; Customer privacy and add the regions where it should show. The banner only appears to visitors in those regions, and only until they choose."),
+ ("I do not see a cookie banner.", "Regimen uses Shopify's own banner. Turn it on in Settings &rarr; Customer privacy and add the regions where it should show. The banner only appears to visitors in those regions, and only until they choose."),
  ("Can I change the fonts?", "Yes, in Theme settings &rarr; Typography, from Shopify's font library."),
  ("Can I translate the theme?", "Yes. Use Shopify's translation tools under Settings &rarr; Languages, or a translation app."),
  ("The page content fades in slowly or not at all.", "Soft fade-ins turn off for shoppers who set their device to reduce motion. If a section stays empty for everyone, contact support with the page link."),
@@ -278,12 +278,12 @@ P["support"] = ("Support", """
 <h2>Support policy</h2>
 <ul>
 <li>We reply to every request within <strong>two business days</strong>, Monday to Friday.</li>
-<li><strong>Covered:</strong> problems with how Shelf works, setup questions about the theme's own settings, and bugs.</li>
+<li><strong>Covered:</strong> problems with how Regimen works, setup questions about the theme's own settings, and bugs.</li>
 <li><strong>Not covered:</strong> custom changes to the code, setting up apps, and issues caused by third-party apps. We can still point you in the right direction.</li>
 <li>We will never ask for your Shopify password. If we need access to your store, you will give it through Shopify's collaborator access.</li>
 </ul>
 <h2>Updates</h2>
-<p>Shelf updates arrive through the Shopify admin. A new version is announced on the theme's page in the Theme Store.</p>
+<p>Regimen updates arrive through the Shopify admin. A new version is announced on the theme's page in the Theme Store.</p>
 """)
 
 open("style.css", "w").write(CSS.strip() + "\n")
