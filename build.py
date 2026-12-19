@@ -160,6 +160,14 @@ P["sections"] = ("Sections and blocks", """
 <tr><td>Custom section</td><td>A free section that accepts theme blocks (Group, Text) and app blocks.</td></tr>
 <tr><td>Routine builder, Routine steps</td><td>See <a href="the-shelf.html">The Shelf</a>.</td></tr>
 </table>
+<h3>Choosing which part of an image stays in view</h3>
+<p>The Hero and Image banner sections have two image settings that help your photo look right on every screen:</p>
+<ul>
+<li><strong>Focal point:</strong> click the image in the section settings and set the point that must always stay visible, such as a face. Shelf keeps that point in view when the screen shape changes.</li>
+<li><strong>Image on phones:</strong> optional. Choose a different photo for screens narrower than 750px. You can set its own focal point too. If you leave it empty, the main image is used.</li>
+</ul>
+<h3>Darkening a hero image</h3>
+<p>If the large text or the header is hard to read on a bright photo, use <strong>Overlay colour</strong> and <strong>Overlay strength</strong> in the Hero section. Strength goes from 0 to 90%. At 0 the overlay is off, which is the default. A dark olive overlay at around 50% works well on most photos.</p>
 <h2>Product page</h2>
 <p>The product page is made of blocks you can reorder: Title, Price, Description, Variant picker, Buy buttons, Text, Pickup availability, Collapsible row, and app blocks. Buy buttons has two checkboxes: show dynamic checkout buttons, and show Shop Pay Installments.</p>
 <h2>Other page types</h2>
