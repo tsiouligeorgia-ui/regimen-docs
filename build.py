@@ -85,7 +85,7 @@ P["index"] = ("Shelf theme documentation", """
 <li>A product page built from blocks, with sizes, Shop Pay Installments, pickup availability, subscription options and room for apps.</li>
 <li>Collections with filters, sorting and tabs; search with filters and live suggestions.</li>
 <li>A cart drawer with a free shipping bar, and a full cart page.</li>
-<li>A cookie banner (off by default), a Custom Liquid section, and pages for contact, about, terms and privacy.</li>
+<li>A Custom Liquid section, and pages for contact, about, terms and privacy.</li>
 <li>Soft fade-ins and hover effects that switch off for shoppers who prefer reduced motion.</li>
 <li>Full control in the theme editor: colours, fonts, every piece of text, image and link.</li>
 </ul>
@@ -93,7 +93,7 @@ P["index"] = ("Shelf theme documentation", """
 <ol>
 <li><a href="getting-started.html">Getting started</a>: install the theme and set up the basics.</li>
 <li><a href="the-shelf.html">The Shelf</a>: set up the routine builder.</li>
-<li><a href="store-features.html">Store features</a>: filters, payments, cookie banner, pickup and subscriptions.</li>
+<li><a href="store-features.html">Store features</a>: filters, payments, cookies and privacy, pickup and subscriptions.</li>
 <li><a href="faq.html">FAQ</a> and <a href="support.html">Support</a> if something does not look right.</li>
 </ol>
 <div class="note"><p>Shelf works without any third-party app. Everything described here is built into the theme or into Shopify itself.</p></div>
@@ -169,7 +169,7 @@ P["sections"] = ("Sections and blocks", """
 <li><strong>Cart and cart drawer:</strong> free shipping bar, order note, express checkout buttons, and the link shown when the bag is empty.</li>
 <li><strong>Blog and article:</strong> topics, excerpts, dates, authors and images can each be shown or hidden.</li>
 <li><strong>404 and password pages:</strong> heading, text, image and button.</li>
-<li><strong>Cookie banner:</strong> see <a href="store-features.html">Store features</a>.</li>
+<li><strong>Cookies and privacy:</strong> see <a href="store-features.html">Store features</a>.</li>
 </ul>
 <h2>Header and footer</h2>
 <ul>
@@ -234,13 +234,8 @@ P["store-features"] = ("Store features", """
 <p>If a product has selling plans, the product page shows <strong>One-time purchase</strong> and each plan with its price. The chosen plan is shown in the cart. Plans are created in Shopify admin by Shopify's subscription features or a subscription app.</p>
 <h2>Unit prices</h2>
 <p>If you give a product a unit price (for example per 100 ml) in the product's price settings, Shelf shows it on product cards, on the product page and in the cart.</p>
-<h2>Cookie banner</h2>
-<p>Shopify has its own cookie banner. Shelf includes an alternative styled to match the theme, which is <strong>off by default</strong>. To use it:</p>
-<ol>
-<li>In Shopify admin, go to <strong>Settings &rarr; Customer privacy</strong> and turn off Shopify's banner. Keep the privacy regions on.</li>
-<li>In the theme editor, open the <strong>Cookie banner</strong> section (in the overlay group) and tick <strong>Show the cookie banner</strong>.</li>
-</ol>
-<p>Do not run both banners at once. Shelf's banner uses Shopify's Customer Privacy tools, so the shopper's choice is respected by Shopify and your apps. Whether you need a banner, and what it must say, depends on where you sell. Check with a legal adviser.</p>
+<h2>Cookies and privacy</h2>
+<p>Shelf does not include its own cookie banner. Use Shopify's: in Shopify admin, go to <strong>Settings &rarr; Customer privacy</strong>, turn on the cookie banner and choose the regions where it should appear. The banner only shows to visitors in those regions, and only until they make a choice. Whether you need a banner, and what it must say, depends on where you sell. Check with a legal adviser.</p>
 <h2>Terms, privacy and withdrawal form</h2>
 <p>Create the pages in <strong>Online Store &rarr; Pages</strong> and use the templates <strong>page.terms</strong> and <strong>page.privacy</strong>. The text comes from your policies in <strong>Settings &rarr; Policies</strong>. The optional Withdrawal form block sends a message to your store email through Shopify's contact form. Shopify does not email the shopper a confirmation, so reply to them yourself if the law where you sell requires it.</p>
 <h2>Custom Liquid and app blocks</h2>
@@ -254,7 +249,7 @@ faqs = [
  ("Why is the Shelf showing a card instead of a cut-out?", "The product has no Shelf image. Add a transparent PNG in the <code>custom.shelf_image</code> metafield. See <a href=\"the-shelf.html\">The Shelf</a>."),
  ("My filters do not show.", "Set them up in the Search &amp; Discovery app under Filters. Also check that <strong>Show filter panel</strong> is ticked in the section."),
  ("The free shipping bar says one thing, but checkout charges shipping.", "The bar uses the goal number in Theme settings &rarr; Cart. Your real shipping rates live in Settings &rarr; Shipping and delivery. Make the two match."),
- ("I see two cookie banners.", "Turn off Shopify's own banner in Settings &rarr; Customer privacy, or leave Shelf's banner switched off."),
+ ("I do not see a cookie banner.", "Shelf uses Shopify's own banner. Turn it on in Settings &rarr; Customer privacy and add the regions where it should show. The banner only appears to visitors in those regions, and only until they choose."),
  ("Can I change the fonts?", "Yes, in Theme settings &rarr; Typography, from Shopify's font library."),
  ("Can I translate the theme?", "Yes. Use Shopify's translation tools under Settings &rarr; Languages, or a translation app."),
  ("The page content fades in slowly or not at all.", "Soft fade-ins turn off for shoppers who set their device to reduce motion. If a section stays empty for everyone, contact support with the page link."),
