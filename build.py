@@ -56,7 +56,7 @@ def page(slug, title, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} · Dresser theme documentation</title>
+<title>{html.escape(title) if title.endswith('documentation') else html.escape(title) + ' · Dresser theme documentation'}</title>
 <meta name="description" content="Documentation for Dresser, a Shopify theme for skincare and beauty shops.">
 <link rel="stylesheet" href="style.css">
 </head>
